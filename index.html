@@ -4,7 +4,36 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Sumit Bhandari — DCEO | Aspiring CEO & Fintech Leader</title>
-  <link rel="icon" href="https://raw.githubusercontent.com/bhandari-sumit/sumit.bhandari/master/favicon.png" type="image/png">
+  <link id="favicon" rel="icon" href="./favicon/frame_00_delay-0.07s.gif" type="image/gif">
+<script>
+  const frames = [
+    './favicon/frame_00_delay-0.07s.gif',
+    './favicon/frame_01_delay-0.07s.gif',
+    './favicon/frame_02_delay-0.07s.gif',
+    './favicon/frame_03_delay-0.07s.gif',
+    './favicon/frame_04_delay-0.07s.gif',
+    './favicon/frame_05_delay-0.07s.gif',
+    './favicon/frame_06_delay-0.07s.gif',
+    './favicon/frame_07_delay-0.07s.gif',
+    './favicon/frame_08_delay-0.07s.gif',
+    './favicon/frame_09_delay-0.07s.gif',
+    './favicon/frame_10_delay-0.07s.gif'
+  ];
+
+  let index = 0;
+  const favicon = document.getElementById('favicon');
+
+  frames.forEach(src => {
+    const img = new Image();
+    img.src = src;
+  });
+
+  setInterval(() => {
+    favicon.href = frames[index];
+    index = (index + 1) % frames.length;
+  }, 100);
+</script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Mono:wght@300;400;500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
   <style>
